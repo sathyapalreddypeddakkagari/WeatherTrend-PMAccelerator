@@ -8,9 +8,6 @@ __pycache__/
 # Jupyter checkpoints
 .ipynb_checkpoints/
 
-# Raw data stays out of git; the notebooks' first cell re-downloads it from Kaggle automatically
-data/*.csv
-data/*.parquet
 
 # OS junk
 Thumbs.db
