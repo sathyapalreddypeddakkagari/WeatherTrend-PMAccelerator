@@ -1,0 +1,7 @@
+MAE,RMSE,MAPE_%
+Ensemble,0.34,0.389,1.481
+SARIMAX_Fourier,0.382,0.447,1.66
+HoltWinters,0.415,0.509,1.825
+RandomForest,0.441,0.604,1.89
+XGBoost,0.524,0.608,2.308
+SeasonalNaive,1.926,1.998,8.423

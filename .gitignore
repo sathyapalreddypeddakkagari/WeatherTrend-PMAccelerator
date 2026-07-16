@@ -1,0 +1,17 @@
+# Virtual environment - never commit this; requirements.txt recreates it
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Raw data stays out of git; the notebooks' first cell re-downloads it from Kaggle automatically
+data/*.csv
+data/*.parquet
+
+# OS junk
+Thumbs.db
+.DS_Store
