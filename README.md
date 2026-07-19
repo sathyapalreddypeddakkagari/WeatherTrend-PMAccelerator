@@ -2,7 +2,7 @@
 
 > **PM Accelerator Mission:** *"By making industry-leading tools and education available to individuals from all backgrounds, we level the playing field for future PM leaders. This is the PM Accelerator motto, as we grant aspiring and experienced PMs what they need most – Access."* — [pmaccelerator.io](https://www.pmaccelerator.io/)
 
-End-to-end analysis and forecasting of the [Global Weather Repository](https://www.kaggle.com/datasets/nelgiriyewithana/global-weather-repository) — 152,022 daily readings for 268 cities in 211 countries (May 2024 → July 2026, 41 features).
+End-to-end analysis and forecasting of the [Global Weather Repository](https://www.kaggle.com/datasets/nelgiriyewithana/global-weather-repository) — 152,022 daily readings for 268 cities in 211 countries (Aug 2023 → July 2026, 41 features).
 
 ## Results at a glance
 
